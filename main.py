@@ -39,7 +39,7 @@ class BleachTrackerApp:
 			"y no podrás recuperarlos hasta cumplir una condición....\n"
 			"Para recuperar tus archivos debes cumplir las siguientes tareas:\n"
 			"1. Ver TODOS los episodios de BLEACH:\n"
-			"2.- Ver el argo de la Guerra Sangrienta de los Mil años\n"
+			"2.- Ver el arco de la Guerra Sangrienta de los Mil años\n"
 			"3.- Aprenderte los nombres de los capitanes y tenientes del Gotei 13\n"
 			"4.- Memorizar al menos 10 Bankai.\n"
 			"ADVERTENCIA: Saltarse los episodios de relleno será considerado una traición\n"
